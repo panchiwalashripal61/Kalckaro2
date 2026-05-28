@@ -92,3 +92,4 @@ The Income Tax and GST calculators support document upload:
 - Tailwind CSS v4
 - Chart.js 4 (lazy loaded)
 - Anthropic SDK (@anthropic-ai/sdk)
+# calcgenie-next
